@@ -3,7 +3,7 @@
   "source_url": "https://fmftp.net/movies?category=4",
   "category_id": "4",
   "category_name": "Korean",
-  "total_items": 379,
+  "total_items": 382,
   "collected_at": "2026-06-18T19:11:58.805083Z",
   "items": {
     "The Shadow's Edge": {
@@ -18,7 +18,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 764,
+      "views": 767,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/The Shadows Edge (2025)/The Shadows Edge (2025).mp4",
@@ -76,7 +76,7 @@
         "Action",
         "Crime"
       ],
-      "views": 258,
+      "views": 262,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/I, the Executioner (2024)/I The Executioner (2024) Korean 1080p WEBRip x264 ESub-MsMod.mp4",
@@ -135,7 +135,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 242,
+      "views": 246,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Exhuma (2024)/Exhuma (2024) Korean 1080p iTunes-WEB x264 AAC 5.1 ESub-MsMod.mkv",
@@ -336,7 +336,7 @@
         "Fantasy",
         "Mystery"
       ],
-      "views": 72,
+      "views": 74,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Dr. Cheon And Lost Talisman (2023)/Dr..Cheon.And.Lost.Talisman.2023.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -425,7 +425,7 @@
         "Documentary",
         "Music"
       ],
-      "views": 37,
+      "views": 38,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/J-Hope In The Box (2023)/J-Hope.In.The.Box.2023.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -627,7 +627,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 34,
+      "views": 38,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Semantic Error The Movie (2022)/Semantic.Error.The.Movie.2022.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -658,7 +658,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "views": 113,
+      "views": 114,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Alienoid (2022)/Alienoid.2022.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -744,7 +744,7 @@
         "Mystery",
         "Drama"
       ],
-      "views": 105,
+      "views": 107,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/The Girl On A Bulldozer (2022)/The.Girl.On.A.Bulldozer.2022.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -772,7 +772,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 40,
+      "views": 42,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/One Day You Will Reach The Sea (2022)/One.Day.You.Will.Reach.The.Sea.2022.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -909,7 +909,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/korean/Prior Convictions (2022)/Prior.Convictions.2022.720p.BluRay.x264.AAC-[YTS.MX].mp4"
     },
     "The Pirates The Last Royal Treasure": {
-      "id": "667",
+      "id": "686",
       "year": "2022",
       "tvg_logo": "https://fmftp.net/content-images/movies/posters/50UQeTrUM7ErXzkvqCsV6EXcM3g.jpg",
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/pwpw1veVNW2Sls5sGbA9mqMYN49.jpg",
@@ -920,13 +920,13 @@
         "Comedy",
         "Fantasy"
       ],
-      "views": 50,
+      "views": 68,
       "links": [
         {
-          "url": "https://fmftp.net/data/disk-1/movies/korean/The Pirates The Last Royal Treasure (2022)/The.Pirates.The.Last.Royal.Treasure.2022.mp4",
+          "url": "https://fmftp.net/data/disk-1/movies/korean/korean/The Pirates The Last Royal Treasure (2022)/The.Pirates.The.Last.Royal.Treasure.2022.mp4",
           "language": "Korean",
           "quality": "",
-          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=667",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=686",
           "type": "stream"
         }
       ],
@@ -936,8 +936,8 @@
       "tmdb_id": "591120",
       "trailers": "eSG7Tjx6X9k",
       "runtime": 0,
-      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=667",
-      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/The Pirates The Last Royal Treasure (2022)/The.Pirates.The.Last.Royal.Treasure.2022.mp4"
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=686",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/korean/The Pirates The Last Royal Treasure (2022)/The.Pirates.The.Last.Royal.Treasure.2022.mp4"
     },
     "Cassiopeia": {
       "id": "519",
@@ -1180,7 +1180,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 47,
+      "views": 51,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Tomb of the River(2021)/Tomb.of.the.River.2021.KOREAN.720p.WEB-DL.x264.ESub-Mkvking.mkv",
@@ -1238,7 +1238,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 18,
+      "views": 20,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Go Seppuku Yourselves (2021)/Go.Seppuku.Yourselves.2021.720p.BluRay.x264.AAC-[YTS.MX].mp4",
@@ -1446,7 +1446,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 16,
+      "views": 17,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Around The Table (2021)/Around.The.Table.2021.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -1568,7 +1568,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 28,
+      "views": 30,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Seobok (2021)/Seobok.2021.720p.BluRay.x264.AAC-[YTS.MX].mp4",
@@ -1746,7 +1746,7 @@
       "genre": [
         "Documentary"
       ],
-      "views": 20,
+      "views": 21,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Character (2021)/Character.2021.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
@@ -1877,34 +1877,33 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/korean/Train to Busan 2 (2020)/Train to Busan 2 (2020).mkv"
     },
     "No Mercy": {
-      "id": "769",
-      "year": "2019",
-      "tvg_logo": "https://fmftp.net/content-images/movies/posters/7DfarQ2v2UhYoobZC4uloa7geyg.jpg",
-      "backdrop": "",
-      "rating": 0.0,
+      "id": "768",
+      "year": "2010",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/iG9fuXtkvaZSnEFMi75U1yv9mjw.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/ljJiJI1ADXaLQXjdBlGTEM8xz3p.jpg",
+      "rating": 7.4,
       "genre": [
         "Action",
-        "Crime",
-        "Thriller"
+        "Drama"
       ],
-      "views": 75,
+      "views": 63,
       "links": [
         {
-          "url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2019)/No Mercy (2019) 1080p FHDRip x264 AAC2.0 - [MSP].mkv",
+          "url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2010)/No Mercy 2010 KOREAN 1080p WEBRip.mkv",
           "language": "Korean",
           "quality": "1080p",
-          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=769",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=768",
           "type": "stream"
         }
       ],
-      "overview": "Where greed hides in the shadow of poverty, the monster lies in wait for people. If there is a wrong step while walking in the dark, all dreams will end immediately. In that darkness you are either a victim ... or you are ... a hunter!",
-      "casts": "",
-      "imdb_id": "",
-      "tmdb_id": "1068758",
+      "overview": "No Mercy (2008) was a PPV which took place on October 5, 2008 at the Rose Garden in Portland, Oregon. It was the 11th and final annual No Mercy event and starred wrestlers from the Raw, SmackDown and ECW brands.  The first main event featured World Heavyweight Champion Chris Jericho defending his championship from Shawn Michaels in a ladder match. The other main event featured defending WWE Champion Triple H versus challenger Jeff Hardy in a singles match. Three featured bouts were scheduled on the undercard. In a singles match between Batista fought John \"Bradshaw\" Layfield for the chance become the number one contender for the World Heavyweight Championship. Another singles match had the The Undertaker versus Big Show. The third was a singles match for the ECW Championship, in which the champion Mark Henry challenged champion Matt Hardy.",
+      "casts": "Chris Irvine, Michael Hickenbottom, Paul Lévesque, Jeff Hardy, Mark Calaway, Paul Wight, John Layfield, Dave Bautista, Óscar Gutiérrez, Glenn Jacobs, Elizabeth Copeland, Candice Michelle, Matthew Hardy, Mark Henry, Anthony Carelli, Anthony White, Lance McNaught",
+      "imdb_id": "tt1305558",
+      "tmdb_id": "218935",
       "trailers": "",
       "runtime": 0,
-      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=769",
-      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2019)/No Mercy (2019) 1080p FHDRip x264 AAC2.0 - [MSP].mkv"
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=768",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2010)/No Mercy 2010 KOREAN 1080p WEBRip.mkv"
     },
     "Ashfall": {
       "id": "511",
@@ -2064,7 +2063,7 @@
         "Crime",
         "Comedy"
       ],
-      "views": 21,
+      "views": 23,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Long Live The King Mokpo Hero (2019)/Long Live The King Mokpo Hero (2019) 720p Korean esub.mp4",
@@ -2183,7 +2182,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 5,
+      "views": 6,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Inseparable Bros (2019)/INSEPARABLE BROS.2018.1080p.FHDRip.H264.AAC-NonDRM.mp4",
@@ -2328,7 +2327,7 @@
       "genre": [
         "Documentary"
       ],
-      "views": 8431,
+      "views": 8435,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/LOVE AGAIN (2018)- with/LOVE.AGAIN.2018.720p.FHDRip.H264.AAC-Mkvking.mkv",
@@ -2535,7 +2534,7 @@
         "Fantasy",
         "Thriller"
       ],
-      "views": 32,
+      "views": 34,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Along with the Gods The Last 49 Days (2018)/Along.With.The.Gods.The.Last.49.Days.2018.720p.BluRay.x264-[YTS.AM].mp4",
@@ -2595,7 +2594,7 @@
         "Comedy",
         "Crime"
       ],
-      "views": 13,
+      "views": 14,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/The Accidental Detective 2- In Action (2018)/The Accidental Detective 2- In Action (2018) 1080p with English sub.mp4",
@@ -2627,7 +2626,7 @@
         "Mystery",
         "Fantasy"
       ],
-      "views": 49,
+      "views": 51,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/How Long Will I Love U (2018)/How.Long.Will.I.Love.U.2018.1080p.BluRay.x264-[YTS.LT].mp4",
@@ -2803,7 +2802,7 @@
         "Action",
         "Mystery"
       ],
-      "views": 37,
+      "views": 39,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Detective K -  Secret of the Living Dead (2018)/Detective K Secret of the Living Dead.mp4",
@@ -2970,7 +2969,7 @@
       "genre": [
         "Documentary"
       ],
-      "views": 18,
+      "views": 19,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/I Can Speak (2017)/I Can Speak Movie - Watch I Can Speak Movie English sub online in high quality.mp4",
@@ -3173,7 +3172,7 @@
         "History",
         "Thriller"
       ],
-      "views": 27,
+      "views": 28,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/1987 When The Day Comes (2017)/1987.When.The.Day.Comes.2017.1080p.BluRay.x264-[YTS.AM].mp4",
@@ -3472,7 +3471,7 @@
         "Mystery",
         "Action"
       ],
-      "views": 4,
+      "views": 5,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/RV - Resurrected Victims (2017)/RV Resurrected Victims.mp4",
@@ -3888,7 +3887,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 26,
+      "views": 28,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/The Tooth and the Nail (2017)/The Tooth and the Nail.mp4",
@@ -4007,7 +4006,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 15,
+      "views": 18,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/On the Beach at Night Alone (2017)/On.the.Beach.at.Night.Alone.2017__720p.BRrip__BDPLEX.mkv",
@@ -4209,7 +4208,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 28,
+      "views": 29,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Fabricated City (2017)/Fabricated.City.2017__720p.BRrip__BDPLEX.mkv",
@@ -4918,7 +4917,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/korean/The Housemaid (2016)/The.Housemaid.2016__720p.WEBrip__BDPLEX.mkv"
     },
     "The Age of Shadows": {
-      "id": "650",
+      "id": "804",
       "year": "2016",
       "tvg_logo": "https://fmftp.net/content-images/movies/posters/fdmbC7BRAvDfgzPtfk9tNqn8QNx.jpg",
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/jo8qm0pocgzLbVEVsaVcvJLVhNF.jpg",
@@ -4927,13 +4926,13 @@
         "Action",
         "Thriller"
       ],
-      "views": 64,
+      "views": 23,
       "links": [
         {
-          "url": "https://fmftp.net/data/disk-1/movies/korean/The Age of Shadows (2016)/The.Age.Of.Shadows.2016__1080p.BRrip__BDPLEX.mp4",
+          "url": "https://fmftp.net/data/disk-1/movies/korean/The Age of Shadows (2016) /The.Age.of.Shadows.2016.720p.BRRip.2A.MkvCage.mkv",
           "language": "Korean",
-          "quality": "1080p",
-          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=650",
+          "quality": "720p",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=804",
           "type": "stream"
         }
       ],
@@ -4943,8 +4942,8 @@
       "tmdb_id": "363579",
       "trailers": "Pmg168t67Vs",
       "runtime": 0,
-      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=650",
-      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/The Age of Shadows (2016)/The.Age.Of.Shadows.2016__1080p.BRrip__BDPLEX.mp4"
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=804",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/The Age of Shadows (2016) /The.Age.of.Shadows.2016.720p.BRRip.2A.MkvCage.mkv"
     },
     "The Last Princess": {
       "id": "811",
@@ -5778,7 +5777,7 @@
         "History",
         "Documentary"
       ],
-      "views": 3,
+      "views": 4,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/The Admiral Roaring Currents (2014)/The.Admiral.Roaring.Currents.2014.1080p.BluRay.AC3.ENG.KOR-ETRG.mkv",
@@ -5896,7 +5895,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 407,
+      "views": 411,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Scarlet Innocence (2014)/Scarlet.Innocence.2014.BluRay.720p.800MB.Ganool.com.mkv",
@@ -6339,7 +6338,7 @@
         "Comedy",
         "Music"
       ],
-      "views": 11,
+      "views": 12,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Miss Granny (2014)/Miss.Granny.2014__1080pBRrip__BDPLEX.mp4",
@@ -6370,7 +6369,7 @@
         "Crime",
         "Comedy"
       ],
-      "views": 1,
+      "views": 2,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Hype Nation (2014)/Hype Nation (2014).mp4",
@@ -6690,7 +6689,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 9879,
+      "views": 9882,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Love Lesson (2013)/Love Lesson.mp4",
@@ -6777,7 +6776,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 22,
+      "views": 24,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Hwayi-A Monster Boy (2013)/Hwayi.A.Monster.Boy.2013.BluRay.1080p.5.1CH.x264.Ganool.mkv",
@@ -6834,7 +6833,7 @@
       "genre": [
         "Music"
       ],
-      "views": 7,
+      "views": 8,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Make Your Move (2013)/Make Your Move (2013) BRRip.mp4",
@@ -7041,7 +7040,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 40,
+      "views": 41,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Miracle in Cell No. 7 (2013)/Miracle in Cell No.7.mkv",
@@ -7070,7 +7069,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 3,
+      "views": 4,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Miracle in Cell No.7 (2013)/Miracle in Cell No.7 (2013) BluRay 720p Ganool[AreaFiles].mkv",
@@ -7452,7 +7451,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 15,
+      "views": 16,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Runway Cop (2012)/Runway Cop 2012 KORFilm XviD-ï¼¡ï¼¢ï¼£.avi",
@@ -7539,7 +7538,7 @@
         "Drama",
         "Music"
       ],
-      "views": 0,
+      "views": 1,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/My Way (2012)/My.Way.2012__BRrip__BDPLEX.mkv",
@@ -8090,7 +8089,7 @@
         "Thriller",
         "Horror"
       ],
-      "views": 214,
+      "views": 224,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/I Saw the Devil (2010)/I.Saw.The.Devil.2010__BRrip__BDPLEX.mkv",
@@ -8499,7 +8498,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 28,
+      "views": 32,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Bandhobi (2009)/Bandhobi (2009) DVDrip.avi",
@@ -8558,7 +8557,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 54,
+      "views": 55,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/My Girlfriend Is an Agent (2009)/My.Girlfriend.Is.An.Agent.2009__BRrip__BDPLEX.mkv",
@@ -8578,7 +8577,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/korean/My Girlfriend Is an Agent (2009)/My.Girlfriend.Is.An.Agent.2009__BRrip__BDPLEX.mkv"
     },
     "Mother": {
-      "id": "592",
+      "id": "593",
       "year": "2009",
       "tvg_logo": "https://fmftp.net/content-images/movies/posters/lkcYWbWC2hlOyiaC649Br4qLjoW.jpg",
       "backdrop": "",
@@ -8586,13 +8585,13 @@
       "genre": [
         "Documentary"
       ],
-      "views": 42,
+      "views": 29,
       "links": [
         {
-          "url": "https://fmftp.net/data/disk-1/movies/korean/Mother (2009)/Mother.2009.720p.BluRay.x264.AAC-[YTS.MX].mp4",
+          "url": "https://fmftp.net/data/disk-1/movies/korean/Mother (Madeo) (2009)/Mother.(Madeo).(2009).1080p.BrRip.x264.AC3.[TuGAZx].mp4",
           "language": "Korean",
-          "quality": "720p",
-          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=592",
+          "quality": "1080p",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=593",
           "type": "stream"
         }
       ],
@@ -8602,8 +8601,8 @@
       "tmdb_id": "698885",
       "trailers": "",
       "runtime": 0,
-      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=592",
-      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/Mother (2009)/Mother.2009.720p.BluRay.x264.AAC-[YTS.MX].mp4"
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=593",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/Mother (Madeo) (2009)/Mother.(Madeo).(2009).1080p.BrRip.x264.AC3.[TuGAZx].mp4"
     },
     "More Than Blue": {
       "id": "838",
@@ -8615,7 +8614,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 58,
+      "views": 60,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/More Than Blue (2009)/bfs-mtb.cd1.avi",
@@ -8964,7 +8963,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 1283,
+      "views": 1284,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Sex Is Zero 2 (2007)/Sex Is Zero 2 Movie  with English sub.mp4",
@@ -9052,7 +9051,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 49,
+      "views": 52,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/My Tutor Friend 2 (2007)/My Tutor Friend 2.mp4",
@@ -9230,7 +9229,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 10,
+      "views": 11,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Puzzle (2006)/Puzzle (2006) - DVDRip by TaniaVGTU.avi",
@@ -9847,7 +9846,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 33,
+      "views": 34,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Daddy Long Legs (2005)/Daddy Long legs.mp4",
@@ -9906,7 +9905,7 @@
         "Romance",
         "Crime"
       ],
-      "views": 238,
+      "views": 240,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/3-Iron (2004)/3.Iron.2004__WEBrip__BDPLEX.mp4",
@@ -10027,7 +10026,7 @@
         "History",
         "War"
       ],
-      "views": 12,
+      "views": 13,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Tae Guk Gi The Brotherhood of War (2004)/The.Brotherhood.of.War.2004__BRrip__BDPLEX.mkv",
@@ -10059,7 +10058,7 @@
         "History",
         "War"
       ],
-      "views": 3,
+      "views": 4,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Taegukgi hwinalrimyeo (2004)/gs88-taegukgi.hwinalrimyeo.mkv",
@@ -10323,7 +10322,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 596,
+      "views": 600,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Sex is Zero (2002)/Sex is Zero Movie with English sub.mp4",
@@ -10410,7 +10409,7 @@
       "genre": [
         "Romance"
       ],
-      "views": 5637,
+      "views": 5640,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Friend (2001)/Friend (2001) DVDrip.avi",
@@ -10440,7 +10439,7 @@
         "Thriller",
         "Romance"
       ],
-      "views": 2655,
+      "views": 2657,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Bad Guy (2001)/Bad.Guy.2001.720p.BRRip.x264.Korean.AAC-ETRG.mp4",
@@ -10619,7 +10618,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 467,
+      "views": 469,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Happy End (1999)/Happy.End.1999.720p.BRRip.x264.Korean.AAC-ETRG.mp4",
@@ -10849,7 +10848,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 26,
+      "views": 28,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Little Forest (2018)/Little Forest Movie.mp4",
@@ -11008,7 +11007,7 @@
       "genre": [
         "Documentary"
       ],
-      "views": 38,
+      "views": 42,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Mother (2009)/Mother.2009.720p.BluRay.x264.AAC-[YTS.MX].mp4",
@@ -11038,7 +11037,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 53,
+      "views": 55,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/No Other Choice (2025)/Eojjeolsuga.Eobsda.2025.720p.BluRay.x264.AAC-[YTS.BZ].mp4",
@@ -11085,9 +11084,99 @@
       "runtime": 0,
       "watch_page": "https://fmftp.net/watch?type=MOVIE&id=515",
       "stream_url": "https://fmftp.net/data/disk-1/movies/korean/Be With You (2018)/Be With You (2018) Eng sub.mp4"
+    },
+    "The Pirates The Last Royal Treasure [667]": {
+      "id": "667",
+      "year": "2022",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/50UQeTrUM7ErXzkvqCsV6EXcM3g.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/pwpw1veVNW2Sls5sGbA9mqMYN49.jpg",
+      "rating": 6.5,
+      "genre": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "views": 50,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/korean/The Pirates The Last Royal Treasure (2022)/The.Pirates.The.Last.Royal.Treasure.2022.mp4",
+          "language": "Korean",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=667",
+          "type": "stream"
+        }
+      ],
+      "overview": "A gutsy crew of Joseon pirates and bandits battle stormy waters, puzzling clues and militant rivals in search of royal gold lost at sea.",
+      "casts": "Kang Ha-neul, Han Hyo-joo, Lee Kwang-soo, Kwon Sang-woo, Chae Soo-bin, Sehun, Kim Seung-o, Park Ji-hwan, Sung Dong-il, Kim Ki-doo, Kim Ki-bang, Kim Sang-kyung, Jang Ji-yong, Kim Woo-hyeon",
+      "imdb_id": "tt17491040",
+      "tmdb_id": "591120",
+      "trailers": "eSG7Tjx6X9k",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=667",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/The Pirates The Last Royal Treasure (2022)/The.Pirates.The.Last.Royal.Treasure.2022.mp4"
+    },
+    "The Age of Shadows [650]": {
+      "id": "650",
+      "year": "2016",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/fdmbC7BRAvDfgzPtfk9tNqn8QNx.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/jo8qm0pocgzLbVEVsaVcvJLVhNF.jpg",
+      "rating": 7.21,
+      "genre": [
+        "Action",
+        "Thriller"
+      ],
+      "views": 64,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/korean/The Age of Shadows (2016)/The.Age.Of.Shadows.2016__1080p.BRrip__BDPLEX.mp4",
+          "language": "Korean",
+          "quality": "1080p",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=650",
+          "type": "stream"
+        }
+      ],
+      "overview": "Set in the late 1920s, The Age of Shadows follows the cat-and-mouse game that unfolds between a group of resistance fighters trying to bring in explosives from Shanghai to destroy key Japanese facilities in Seoul, and Japanese agents trying to stop them.",
+      "casts": "Song Kang-ho, Gong Yoo, Han Ji-min, Shingo Tsurumi, Um Tae-goo, Shin Sung-rok, Lee Byung-hun, Park Hee-soon, Heo Sung-tae, Kim Dong-young, Go Joon, Seo Young-joo, Lee Hwan, Choi Yu-hwa, Han Soo-yeon, Nam Moon-chul, Heo Hyung-kyu, Jeong Do-won, Hiromitsu Takeda, Jeong Ha-dam, Lee Seung-jin, Kim Tae-jun, Geum Sae-rok, Won Jin-ah, Park Ki-seon, Lee Sol-gu, Lee Sang-hee, Kwak Eun-jin, Choi Hee-do",
+      "imdb_id": "tt4914580",
+      "tmdb_id": "363579",
+      "trailers": "Pmg168t67Vs",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=650",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/The Age of Shadows (2016)/The.Age.Of.Shadows.2016__1080p.BRrip__BDPLEX.mp4"
+    },
+    "No Mercy [769]": {
+      "id": "769",
+      "year": "2019",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/7DfarQ2v2UhYoobZC4uloa7geyg.jpg",
+      "backdrop": "",
+      "rating": 0.0,
+      "genre": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "views": 75,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2019)/No Mercy (2019) 1080p FHDRip x264 AAC2.0 - [MSP].mkv",
+          "language": "Korean",
+          "quality": "1080p",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=769",
+          "type": "stream"
+        }
+      ],
+      "overview": "Where greed hides in the shadow of poverty, the monster lies in wait for people. If there is a wrong step while walking in the dark, all dreams will end immediately. In that darkness you are either a victim ... or you are ... a hunter!",
+      "casts": "",
+      "imdb_id": "",
+      "tmdb_id": "1068758",
+      "trailers": "",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=769",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2019)/No Mercy (2019) 1080p FHDRip x264 AAC2.0 - [MSP].mkv"
     }
   },
-  "last_updated": "2026-11-27T06:43:02.395860Z",
+  "last_updated": "2026-11-29T05:34:40.560795Z",
   "expected_total": 377,
   "failed_pages": null
 }
