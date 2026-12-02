@@ -24071,6 +24071,20 @@
       }
     ]
   },
+  "Campus Drivers": {
+    "year": "2026",
+    "tvg_logo": "https://fmftp.net/content-images/tv-shows/posters/kTgV6VLp70QOBpCZqvEuTWAA4Ng.jpg",
+    "links": [
+      {
+        "added": "2026-12-02",
+        "language": "English",
+        "season": 1,
+        "episode": 1,
+        "episode_title": "Campus Drivers S1E1 - Heartbreak",
+        "url": "https://fmftp.net/data/disk-1/tvseries/English/Campus%20Drivers/s01/Campus%20Drivers%20s01e01.mp4"
+      }
+    ]
+  },
   "Capitani": {
     "year": "2019",
     "tvg_logo": "https://fmftp.net/content-images/tv-shows/posters/AltQRrBvpQNecDNFtrAQmCNAqvq.jpg",
@@ -102220,8 +102234,8 @@
     ]
   },
   "Superman and Lois": {
-    "year": "2021",
-    "tvg_logo": "https://fmftp.net/content-images/tv-shows/posters/vlv1gn98GqMnKHLSh0dNciqGfBl.jpg",
+    "year": "1993",
+    "tvg_logo": "https://fmftp.net/content-images/tv-shows/posters/veNiZIiBsSWSAfVcJzudcuD7N0e.jpg",
     "links": [
       {
         "added": "2026-06-24",
