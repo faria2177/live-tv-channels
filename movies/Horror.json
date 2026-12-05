@@ -17,7 +17,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 562,
+      "views": 563,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Sewu Dino (2023)/Sewu.Dino.2023.Indonesian.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -275,7 +275,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 262,
+      "views": 266,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Sijjin 3 The Forbidden Love (2016)/Siccin 3 (2016) Turkish 720p AMZN-WEB x264 AAC 5.1 ESub-MsMod.mkv",
@@ -849,7 +849,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 64,
+      "views": 66,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Triangle (2009)/Triangle(2009).mp4",
@@ -1379,7 +1379,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 43,
+      "views": 45,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Panic Room (2002)/Panic.Room(2002).mp4",
@@ -1429,7 +1429,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/horror/Cube (1997)/Cube(1997).mp4"
     }
   },
-  "last_updated": "2026-12-03T23:45:31.662777Z",
+  "last_updated": "2026-12-05T06:05:12.070144Z",
   "expected_total": 49,
   "failed_pages": null
 }
