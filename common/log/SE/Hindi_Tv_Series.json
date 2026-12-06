@@ -2401,6 +2401,20 @@
       }
     ]
   },
+  "Bhedh Sach Ki Keemat": {
+    "year": "2026",
+    "tvg_logo": "https://fmftp.net/content-images/tv-shows/posters/aTlGm7KR41bJFlTuQMpPvmBKUYd.jpg",
+    "links": [
+      {
+        "added": "2026-12-05",
+        "language": "Hindi",
+        "season": 1,
+        "episode": 1,
+        "episode_title": "Bhedh Sach Ki Keemat S1E1 - Aakhri Raat",
+        "url": "https://fmftp.net/data/disk-1/tvseries/Indian/Bhedh%20Sach%20Ki%20Keemat/s01/Bhedh%20Sach%20Ki%20Keemat%20s01e01.mp4"
+      }
+    ]
+  },
   "Bicchoo Ka Khel": {
     "year": "2020",
     "tvg_logo": "https://fmftp.net/content-images/tv-shows/posters/1lU7XUtlZ7nDtN5k5NUsXHQo6Qh.jpg",
@@ -10728,6 +10742,20 @@
         "episode": 1,
         "episode_title": "Matka King S1E1 - Taqdeer, Tadbeer, Tarkeeb!",
         "url": "https://fmftp.net/data/disk-1/tvseries/Indian/Matka%20King/s01/Matka%20King%20s01e01.mp4"
+      }
+    ]
+  },
+  "Melbourne Mates": {
+    "year": "2026",
+    "tvg_logo": "https://fmftp.net/content-images/tv-shows/posters/nk6rU7Nn0UjEsioAV8zh2O5MGgY.jpg",
+    "links": [
+      {
+        "added": "2026-12-05",
+        "language": "Hindi",
+        "season": 1,
+        "episode": 1,
+        "episode_title": "Melbourne Mates S1E1 - Meet Up",
+        "url": "https://fmftp.net/data/disk-1/tvseries/Indian/Melbourne%20Mates/s01/Melbourne%20Mates%20s01e01.mp4"
       }
     ]
   },

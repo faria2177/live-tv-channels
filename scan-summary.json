@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T12:00:43+00:00",
+  "generated_at": "2026-12-06T03:40:24+00:00",
   "validate_links": "advanced",
   "drop_invalid_links": true,
   "categories": 5,
-  "series_seen": 1363,
-  "series_written": 1360,
-  "links_seen": 23346,
-  "links_valid": 23343,
+  "series_seen": 1366,
+  "series_written": 1363,
+  "links_seen": 23349,
+  "links_valid": 23346,
   "links_invalid": 3,
   "changed_files": [
     "common/log/SE/English_Tv_Series.json",
