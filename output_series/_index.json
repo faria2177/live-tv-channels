@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-06T20:58:03Z",
+  "built_at": "2026-12-07T08:55:58Z",
   "output_dir": "output_series",
   "files": [
     {
@@ -29,10 +29,10 @@
     {
       "file": "Korean_Tv_Series.json",
       "mode": "legacy",
-      "total_series": 106,
-      "series_with_episodes": 106,
+      "total_series": 107,
+      "series_with_episodes": 107,
       "series_with_errors": 0,
-      "total_episodes": 1590
+      "total_episodes": 1598
     },
     {
       "file": "Turkish_Tv_Series.json",
@@ -43,6 +43,6 @@
       "total_episodes": 31
     }
   ],
-  "grand_total_series": 1370,
-  "grand_total_episodes": 23371
+  "grand_total_series": 1371,
+  "grand_total_episodes": 23379
 }
