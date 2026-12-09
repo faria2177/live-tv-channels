@@ -17,7 +17,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 566,
+      "views": 568,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Sewu Dino (2023)/Sewu.Dino.2023.Indonesian.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -529,7 +529,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 31,
+      "views": 32,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Grave Encounters 2 (2012)/Grave.Encounters.2.(2012).mp4",
@@ -908,7 +908,7 @@
         "Thriller",
         "Horror"
       ],
-      "views": 38,
+      "views": 39,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/[Rec]² (2009)/[Rec].2(2009).mp4",
@@ -1230,7 +1230,7 @@
         "Adventure",
         "Horror"
       ],
-      "views": 73,
+      "views": 75,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/The Descent (2005)/The.Descent(2005).mp4",
@@ -1429,7 +1429,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/horror/Cube (1997)/Cube(1997).mp4"
     }
   },
-  "last_updated": "2026-12-07T06:14:57.413927Z",
+  "last_updated": "2026-12-09T09:38:11.122811Z",
   "expected_total": 49,
   "failed_pages": null
 }
