@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:19:50.537982Z",
+  "generated_at": "2026-12-11T13:26:35.103715Z",
   "total_movies": 23038,
   "total_series": 1365,
   "total_episodes": 23379,
@@ -12,8 +12,8 @@
         "category_id": "1",
         "file": "movies/Bollywood.json",
         "count": 2971,
-        "new": 1,
-        "updated": 2970,
+        "new": 0,
+        "updated": 2971,
         "total_episodes": null,
         "expected_total": 2971
       },
