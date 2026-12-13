@@ -131,7 +131,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 133,
+      "views": 135,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Siccin 5 (2018)/Siccin 5 (2018) Turkish 720p AMZN-WEB x264 AAC 5.1 MSubs-MsMod.mkv",
@@ -190,7 +190,7 @@
         "Horror",
         "Mystery"
       ],
-      "views": 187,
+      "views": 188,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Pengabdi Setan (2017)/Pengabdi Setan.mp4",
@@ -275,7 +275,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 270,
+      "views": 277,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Sijjin 3 The Forbidden Love (2016)/Siccin 3 (2016) Turkish 720p AMZN-WEB x264 AAC 5.1 ESub-MsMod.mkv",
@@ -849,7 +849,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 68,
+      "views": 69,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Triangle (2009)/Triangle(2009).mp4",
@@ -1114,7 +1114,7 @@
         "Horror",
         "Mystery"
       ],
-      "views": 78,
+      "views": 84,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/1408 (2007)/1408(2007).mp4",
@@ -1144,7 +1144,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 32,
+      "views": 33,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Saw III (2006)/Saw.III.UNRATED(2006).mp4",
@@ -1201,7 +1201,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 50,
+      "views": 53,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Saw II (2005)/Saw.II.UNRATED(2005).mp4",
@@ -1230,7 +1230,7 @@
         "Adventure",
         "Horror"
       ],
-      "views": 75,
+      "views": 81,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/The Descent (2005)/The.Descent(2005).mp4",
@@ -1290,7 +1290,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 95,
+      "views": 98,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Saw (2004)/Saw.I.UNRATED(2004).mp4",
@@ -1429,7 +1429,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/horror/Cube (1997)/Cube(1997).mp4"
     }
   },
-  "last_updated": "2026-12-11T13:43:32.146294Z",
+  "last_updated": "2026-12-13T11:45:27.103214Z",
   "expected_total": 49,
   "failed_pages": null
 }
