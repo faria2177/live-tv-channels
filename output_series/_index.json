@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-15T10:23:43Z",
+  "built_at": "2026-12-16T06:12:56Z",
   "output_dir": "output_series",
   "files": [
     {
@@ -16,7 +16,7 @@
       "total_series": 932,
       "series_with_episodes": 932,
       "series_with_errors": 0,
-      "total_episodes": 19034
+      "total_episodes": 19042
     },
     {
       "file": "Indian_Tv_Series.json",
@@ -44,5 +44,5 @@
     }
   ],
   "grand_total_series": 1373,
-  "grand_total_episodes": 23386
+  "grand_total_episodes": 23394
 }
