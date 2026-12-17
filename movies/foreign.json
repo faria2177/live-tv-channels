@@ -44,7 +44,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 264,
+      "views": 266,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/foreigner movie/Cook Up a Storm (2017)/Cook.Up.A.Storm.2017.Chinese.1080p.BluRay.x264.AAC.5.1.ESub-YTS.mkv",
@@ -73,7 +73,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 895,
+      "views": 899,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/foreigner movie/Blue Is The Warmest Color (2013)/Blue.Is.The.Warmest.Color.2013.720p.BluRay.x264-[YTS.AM].mp4",
@@ -101,7 +101,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 122,
+      "views": 124,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/foreigner movie/Bekas (2012)/Bekas.2012.720p.BluRay.x264.AAC-[YTS.MX].mp4",
@@ -208,7 +208,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/foreigner movie/Close-Up (1992)/Close-Up.1990.720p.BluRay.x264.AAC-[YTS.MX].mp4"
     }
   },
-  "last_updated": "2026-12-15T18:25:42.058551Z",
+  "last_updated": "2026-12-17T04:50:01.305445Z",
   "expected_total": 7,
   "failed_pages": null
 }
