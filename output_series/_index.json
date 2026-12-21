@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-20T17:36:51Z",
+  "built_at": "2026-12-21T06:13:56Z",
   "output_dir": "output_series",
   "files": [
     {
@@ -13,10 +13,10 @@
     {
       "file": "English_Tv_Series.json",
       "mode": "legacy",
-      "total_series": 932,
-      "series_with_episodes": 932,
+      "total_series": 933,
+      "series_with_episodes": 933,
       "series_with_errors": 0,
-      "total_episodes": 19042
+      "total_episodes": 19054
     },
     {
       "file": "Indian_Tv_Series.json",
@@ -43,6 +43,6 @@
       "total_episodes": 31
     }
   ],
-  "grand_total_series": 1375,
-  "grand_total_episodes": 23396
+  "grand_total_series": 1376,
+  "grand_total_episodes": 23408
 }
