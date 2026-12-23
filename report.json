@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:47:03.722502Z",
+  "generated_at": "2026-12-23T04:37:50.203639Z",
   "total_movies": 23106,
   "total_series": 1370,
   "total_episodes": 23408,
@@ -22,8 +22,8 @@
         "category_id": "2",
         "file": "movies/Hollywood.json",
         "count": 15868,
-        "new": 3,
-        "updated": 15865,
+        "new": 0,
+        "updated": 15868,
         "total_episodes": null,
         "expected_total": 15868
       },
@@ -72,8 +72,8 @@
         "category_id": "7",
         "file": "movies/Indian_Bangla.json",
         "count": 692,
-        "new": 2,
-        "updated": 690,
+        "new": 0,
+        "updated": 692,
         "total_episodes": null,
         "expected_total": 692
       },
@@ -107,8 +107,8 @@
         "category_id": "9",
         "file": "series/English_Tv_Series.json",
         "count": 928,
-        "new": 1,
-        "updated": 927,
+        "new": 0,
+        "updated": 928,
         "total_episodes": 19054,
         "expected_total": 928
       },
