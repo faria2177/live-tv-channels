@@ -1,14 +1,14 @@
 {
-  "built_at": "2026-12-24T19:19:02Z",
+  "built_at": "2026-12-25T06:57:14Z",
   "output_dir": "output_series",
   "files": [
     {
       "file": "Bangla_Tv_Series.json",
       "mode": "legacy",
-      "total_series": 92,
-      "series_with_episodes": 91,
+      "total_series": 93,
+      "series_with_episodes": 92,
       "series_with_errors": 0,
-      "total_episodes": 613
+      "total_episodes": 614
     },
     {
       "file": "English_Tv_Series.json",
@@ -21,10 +21,10 @@
     {
       "file": "Indian_Tv_Series.json",
       "mode": "legacy",
-      "total_series": 242,
-      "series_with_episodes": 241,
+      "total_series": 244,
+      "series_with_episodes": 243,
       "series_with_errors": 1,
-      "total_episodes": 2103
+      "total_episodes": 2114
     },
     {
       "file": "Korean_Tv_Series.json",
@@ -43,6 +43,6 @@
       "total_episodes": 31
     }
   ],
-  "grand_total_series": 1376,
-  "grand_total_episodes": 23399
+  "grand_total_series": 1379,
+  "grand_total_episodes": 23411
 }
