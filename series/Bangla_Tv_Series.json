@@ -3,8 +3,8 @@
   "source_url": "https://fmftp.net/tv-shows?category=12",
   "category_id": "12",
   "category_name": "Bangla Tv Series",
-  "total_items": 92,
-  "expected_total": 92,
+  "total_items": 93,
+  "expected_total": 93,
   "failed_pages": null,
   "collected_at": "2026-11-15T04:53:07.727859Z",
   "items": {
@@ -36,7 +36,7 @@
               "release_date": "2026-11-06T00:00:00.000Z",
               "still_path": "/5DaiSceJr6LxNkaYhFyrNdAKzdc.jpg",
               "online_rating": 0.0,
-              "views": 192,
+              "views": 212,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=9178&episode=42355"
             }
           ]
@@ -70,7 +70,7 @@
               "release_date": null,
               "still_path": null,
               "online_rating": 0.0,
-              "views": 144,
+              "views": 149,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=9170&episode=42159"
             }
           ]
@@ -141,7 +141,7 @@
               "release_date": "2026-07-10T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 551,
+              "views": 558,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=8898&episode=35918"
             }
           ]
@@ -177,7 +177,7 @@
               "release_date": "2026-06-25T00:00:00.000Z",
               "still_path": "/2oLtrv9fJUFhR0OdMtx1LuAm1th.jpg",
               "online_rating": 0.0,
-              "views": 1175,
+              "views": 1180,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=8782&episode=34817"
             }
           ]
@@ -213,7 +213,7 @@
               "release_date": "2026-03-06T00:00:00.000Z",
               "still_path": "/3GxmeO4mBPi1ko2M2CFBou3CKws.jpg",
               "online_rating": 0.0,
-              "views": 1167,
+              "views": 1176,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=8241&episode=33230"
             }
           ]
@@ -247,7 +247,7 @@
               "release_date": "2026-05-01T00:00:00.000Z",
               "still_path": "/5UVsGM44rSSzkKqPm6bcp8sh4Wp.jpg",
               "online_rating": 0.0,
-              "views": 476,
+              "views": 477,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=8499&episode=34056"
             }
           ]
@@ -433,7 +433,7 @@
               "release_date": null,
               "still_path": null,
               "online_rating": 0.0,
-              "views": 548,
+              "views": 550,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=6133&episode=26447"
             }
           ]
@@ -467,7 +467,7 @@
               "release_date": "2025-06-09T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 1155,
+              "views": 1166,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=8305&episode=33601"
             }
           ]
@@ -576,7 +576,7 @@
               "release_date": "2025-03-20T00:00:00.000Z",
               "still_path": "/s8A2mbectRihF54O7BzZY3i8oOr.jpg",
               "online_rating": 7.7,
-              "views": 836,
+              "views": 843,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=814&episode=16786"
             },
             {
@@ -586,7 +586,7 @@
               "release_date": "2025-03-20T00:00:00.000Z",
               "still_path": "/MeGRWB5RaP1RZnmKZJE0VBBNZs.jpg",
               "online_rating": 10.0,
-              "views": 131,
+              "views": 133,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=814&episode=16787"
             },
             {
@@ -758,7 +758,7 @@
               "release_date": null,
               "still_path": null,
               "online_rating": 0.0,
-              "views": 71,
+              "views": 72,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=9177&episode=42354"
             }
           ]
@@ -792,7 +792,7 @@
               "release_date": "2025-06-05T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 943,
+              "views": 945,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=779&episode=16433"
             }
           ]
@@ -829,7 +829,7 @@
               "release_date": "2025-10-04T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 680,
+              "views": 683,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=4479&episode=25150"
             }
           ]
@@ -950,7 +950,7 @@
               "release_date": "2024-10-10T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 564,
+              "views": 566,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=8180&episode=32772"
             },
             {
@@ -1192,7 +1192,7 @@
               "release_date": "2023-04-21T00:00:00.000Z",
               "still_path": "/1IpKoxjCAtxr0VBPcegW6i0CosZ.jpg",
               "online_rating": 0.0,
-              "views": 512,
+              "views": 520,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=828&episode=17002"
             },
             {
@@ -1202,7 +1202,7 @@
               "release_date": "2023-04-21T00:00:00.000Z",
               "still_path": "/jkQ0uof7S1Wut7m1N8aZYlY3kXH.jpg",
               "online_rating": 0.0,
-              "views": 161,
+              "views": 163,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=828&episode=17003"
             },
             {
@@ -1212,7 +1212,7 @@
               "release_date": "2023-04-21T00:00:00.000Z",
               "still_path": "/reCdXBqs1sEgwBIoM3wVRbdkn7O.jpg",
               "online_rating": 0.0,
-              "views": 189,
+              "views": 191,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=828&episode=17004"
             },
             {
@@ -1222,7 +1222,7 @@
               "release_date": "2023-04-21T00:00:00.000Z",
               "still_path": "/6PEe7oLRu9NnLoe4HuHjgwaRAKK.jpg",
               "online_rating": 0.0,
-              "views": 118,
+              "views": 122,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=828&episode=17005"
             },
             {
@@ -1232,7 +1232,7 @@
               "release_date": "2023-04-21T00:00:00.000Z",
               "still_path": "/eNw2nLirwPhTmazWU8iTqhEFGaI.jpg",
               "online_rating": 0.0,
-              "views": 92,
+              "views": 96,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=828&episode=17006"
             },
             {
@@ -1242,7 +1242,7 @@
               "release_date": "2023-04-21T00:00:00.000Z",
               "still_path": "/zqECYQoba94SB5xvYsRDRk7i4gP.jpg",
               "online_rating": 0.0,
-              "views": 88,
+              "views": 90,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=828&episode=17007"
             },
             {
@@ -1252,7 +1252,7 @@
               "release_date": "2023-04-21T00:00:00.000Z",
               "still_path": "/cF1UrICVEbKkuhHDfiitePgmiIh.jpg",
               "online_rating": 0.0,
-              "views": 97,
+              "views": 99,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=828&episode=17008"
             }
           ]
@@ -1268,7 +1268,7 @@
               "release_date": "2025-03-31T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 1351,
+              "views": 1355,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=828&episode=17009"
             }
           ]
@@ -1304,7 +1304,7 @@
               "release_date": "2023-11-09T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 153,
+              "views": 154,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=838&episode=17064"
             },
             {
@@ -1421,7 +1421,7 @@
               "release_date": "2023-03-07T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 203,
+              "views": 207,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=837&episode=17058"
             },
             {
@@ -1507,7 +1507,7 @@
               "release_date": "2023-02-14T00:00:00.000Z",
               "still_path": "/yyTkhJvDLr1KocI3iBQJrYxV8sT.jpg",
               "online_rating": 0.0,
-              "views": 90,
+              "views": 94,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=822&episode=16934"
             },
             {
@@ -1517,7 +1517,7 @@
               "release_date": "2023-02-14T00:00:00.000Z",
               "still_path": "/oR949rU52irdo9myQmviW2hupiI.jpg",
               "online_rating": 0.0,
-              "views": 25,
+              "views": 29,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=822&episode=16936"
             },
             {
@@ -1537,7 +1537,7 @@
               "release_date": "2023-02-14T00:00:00.000Z",
               "still_path": "/47C5kBTi8y5B5ua9K9CQQ41ghHX.jpg",
               "online_rating": 0.0,
-              "views": 22,
+              "views": 24,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=822&episode=16940"
             },
             {
@@ -1947,7 +1947,7 @@
               "release_date": "2022-04-14T00:00:00.000Z",
               "still_path": "/8xMbtXOE9C9wAatnJ4MnERFX7o5.jpg",
               "online_rating": 0.0,
-              "views": 1458,
+              "views": 1464,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=5570&episode=25809"
             },
             {
@@ -1957,7 +1957,7 @@
               "release_date": "2022-04-14T00:00:00.000Z",
               "still_path": "/c32Zdw3RD3jmBjRhHRUMt7WkA5P.jpg",
               "online_rating": 0.0,
-              "views": 558,
+              "views": 560,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=5570&episode=25810"
             },
             {
@@ -2064,7 +2064,7 @@
               "release_date": "2021-06-25T00:00:00.000Z",
               "still_path": "/5awWRsZqZf6Ghi5vyNsYRuEYdsp.jpg",
               "online_rating": 10.0,
-              "views": 670,
+              "views": 685,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=823&episode=16954"
             },
             {
@@ -2074,7 +2074,7 @@
               "release_date": "2021-06-25T00:00:00.000Z",
               "still_path": "/iZn6AFpNgvV3AmIwCRe2QvLQFdE.jpg",
               "online_rating": 0.0,
-              "views": 216,
+              "views": 218,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=823&episode=16955"
             },
             {
@@ -2084,7 +2084,7 @@
               "release_date": "2021-06-25T00:00:00.000Z",
               "still_path": "/uwnQQP5Pzhu0wgoRyhI11AXORtr.jpg",
               "online_rating": 0.0,
-              "views": 171,
+              "views": 175,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=823&episode=16957"
             },
             {
@@ -2094,7 +2094,7 @@
               "release_date": "2021-06-25T00:00:00.000Z",
               "still_path": "/bR4Dl7d7wh7mF9udYpZKbIWcAuA.jpg",
               "online_rating": 0.0,
-              "views": 159,
+              "views": 165,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=823&episode=16959"
             },
             {
@@ -2104,7 +2104,7 @@
               "release_date": "2021-06-25T00:00:00.000Z",
               "still_path": "/42b46ZrFmjK0aH0rl6tCUBfyQX4.jpg",
               "online_rating": 0.0,
-              "views": 143,
+              "views": 149,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=823&episode=16961"
             },
             {
@@ -2114,7 +2114,7 @@
               "release_date": "2021-06-25T00:00:00.000Z",
               "still_path": "/s9nECnR1CIQe2cM7um4xQ58Rcyi.jpg",
               "online_rating": 0.0,
-              "views": 128,
+              "views": 134,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=823&episode=16962"
             },
             {
@@ -2124,7 +2124,7 @@
               "release_date": "2021-06-25T00:00:00.000Z",
               "still_path": "/xEXmm3NXDQ8ktU5GtCufxweipLp.jpg",
               "online_rating": 0.0,
-              "views": 127,
+              "views": 133,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=823&episode=16963"
             },
             {
@@ -2134,7 +2134,7 @@
               "release_date": "2021-06-25T00:00:00.000Z",
               "still_path": "/8RPY33C1th05q5rbaxIwh1Re8vd.jpg",
               "online_rating": 0.0,
-              "views": 146,
+              "views": 151,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=823&episode=16964"
             }
           ]
@@ -2623,7 +2623,7 @@
               "release_date": "2020-01-10T00:00:00.000Z",
               "still_path": "/nOjgkXqkrlCCb8TshnLt87h1gjI.jpg",
               "online_rating": 0.0,
-              "views": 711,
+              "views": 721,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=813&episode=16778"
             },
             {
@@ -2633,7 +2633,7 @@
               "release_date": "2020-01-10T00:00:00.000Z",
               "still_path": "/aeXvf8yDxV2xtSN29D0FiYw7IJr.jpg",
               "online_rating": 0.0,
-              "views": 311,
+              "views": 318,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=813&episode=16779"
             }
           ]
@@ -2649,7 +2649,7 @@
               "release_date": "2020-02-02T00:00:00.000Z",
               "still_path": "/xK1gQaTRNvAvmkLmbrk2YJ2MNXB.jpg",
               "online_rating": 0.0,
-              "views": 384,
+              "views": 390,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=813&episode=16780"
             },
             {
@@ -2659,7 +2659,7 @@
               "release_date": "2020-02-02T00:00:00.000Z",
               "still_path": "/phGFuZhEGGM0rJcJH7l1LsrqU3g.jpg",
               "online_rating": 0.0,
-              "views": 148,
+              "views": 150,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=813&episode=16781"
             }
           ]
@@ -2675,7 +2675,7 @@
               "release_date": "2020-02-02T00:00:00.000Z",
               "still_path": "/ndRQkl2ruNo76lnl6EIgTcYy0y0.jpg",
               "online_rating": 0.0,
-              "views": 522,
+              "views": 525,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=813&episode=16782"
             },
             {
@@ -2685,7 +2685,7 @@
               "release_date": "2020-02-02T00:00:00.000Z",
               "still_path": "/cd40MhaT33N7RZjVsAfINYEcT0g.jpg",
               "online_rating": 0.0,
-              "views": 161,
+              "views": 162,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=813&episode=16783"
             }
           ]
@@ -2701,7 +2701,7 @@
               "release_date": "2024-03-12T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 3123,
+              "views": 3127,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=813&episode=16784"
             },
             {
@@ -2711,7 +2711,7 @@
               "release_date": "2024-03-19T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 725,
+              "views": 727,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=813&episode=16785"
             }
           ]
@@ -2747,7 +2747,7 @@
               "release_date": "2020-10-22T00:00:00.000Z",
               "still_path": "/qBeeJjpF5iXo7lyhsUl7OdkDsJ5.jpg",
               "online_rating": 0.0,
-              "views": 205,
+              "views": 206,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=795&episode=16576"
             },
             {
@@ -3074,7 +3074,7 @@
               "release_date": "2020-07-15T00:00:00.000Z",
               "still_path": "/izj6uNxgrgx0jl20RYgdN7Ghh7G.jpg",
               "online_rating": 10.0,
-              "views": 101,
+              "views": 102,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=854&episode=17181"
             },
             {
@@ -3201,7 +3201,7 @@
               "release_date": "2020-06-19T00:00:00.000Z",
               "still_path": "/1jWKME1vjRJaAhvrkhQkJVHJIdf.jpg",
               "online_rating": 0.0,
-              "views": 110,
+              "views": 113,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=816&episode=16805"
             },
             {
@@ -3327,7 +3327,7 @@
               "release_date": "2020-03-26T00:00:00.000Z",
               "still_path": "/tyaxJ98rIwkU9QWbyeFkFcI8g1K.jpg",
               "online_rating": 0.0,
-              "views": 87,
+              "views": 90,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=792&episode=16645"
             },
             {
@@ -3841,7 +3841,7 @@
               "release_date": null,
               "still_path": null,
               "online_rating": 0.0,
-              "views": 183,
+              "views": 184,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=807&episode=16693"
             }
           ]
@@ -3878,7 +3878,7 @@
               "release_date": "2019-08-09T00:00:00.000Z",
               "still_path": "/xekiaGiKs8gVAE12swt5dTLxxWl.jpg",
               "online_rating": 0.0,
-              "views": 75,
+              "views": 79,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=839&episode=17073"
             },
             {
@@ -3888,7 +3888,7 @@
               "release_date": "2019-08-09T00:00:00.000Z",
               "still_path": "/tJWSRpTGLrwGyXPB6xjhvmmOw2S.jpg",
               "online_rating": 0.0,
-              "views": 22,
+              "views": 24,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=839&episode=17074"
             },
             {
@@ -3898,7 +3898,7 @@
               "release_date": "2019-08-09T00:00:00.000Z",
               "still_path": "/s4cxI6Cfoip0egxCqi8S0jkPwBo.jpg",
               "online_rating": 0.0,
-              "views": 17,
+              "views": 19,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=839&episode=17075"
             },
             {
@@ -3908,7 +3908,7 @@
               "release_date": "2019-08-09T00:00:00.000Z",
               "still_path": "/hr5gVMoqepZakEAvJi0vfk8AqaP.jpg",
               "online_rating": 0.0,
-              "views": 9,
+              "views": 11,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=839&episode=17076"
             },
             {
@@ -3918,7 +3918,7 @@
               "release_date": "2019-08-09T00:00:00.000Z",
               "still_path": "/92LhEkAd3CjyPWyNL2Krk8736bW.jpg",
               "online_rating": 0.0,
-              "views": 10,
+              "views": 12,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=839&episode=17077"
             }
           ]
@@ -4509,7 +4509,7 @@
               "release_date": "2019-09-20T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 220,
+              "views": 224,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=777&episode=16427"
             },
             {
@@ -5140,7 +5140,7 @@
               "release_date": "2019-03-14T00:00:00.000Z",
               "still_path": "/xrbGSL8HszgEHIeRnHcT27iHTz0.jpg",
               "online_rating": 0.0,
-              "views": 145,
+              "views": 152,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=778&episode=16423"
             },
             {
@@ -5272,7 +5272,7 @@
               "release_date": "2019-01-18T00:00:00.000Z",
               "still_path": "/t7jtkIH97ogKfwkENQJl79fG4Jz.jpg",
               "online_rating": 0.0,
-              "views": 152,
+              "views": 154,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=851&episode=17161"
             },
             {
@@ -5478,7 +5478,7 @@
               "release_date": "2018-03-03T00:00:00.000Z",
               "still_path": "/w7bF5sNQxGWZSQRZflVJF1LEbNJ.jpg",
               "online_rating": 0.0,
-              "views": 169,
+              "views": 175,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=799&episode=16653"
             },
             {
@@ -5548,7 +5548,7 @@
               "release_date": "2018-03-03T00:00:00.000Z",
               "still_path": "/w7bF5sNQxGWZSQRZflVJF1LEbNJ.jpg",
               "online_rating": 0.0,
-              "views": 24,
+              "views": 26,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=799&episode=16660"
             },
             {
@@ -5667,7 +5667,7 @@
               "release_date": null,
               "still_path": null,
               "online_rating": 0.0,
-              "views": 26,
+              "views": 27,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=794&episode=16514"
             }
           ]
@@ -5865,7 +5865,7 @@
               "release_date": "2018-09-29T00:00:00.000Z",
               "still_path": "/1jsLmWfudnnl1LxrVTCtk2mWJOD.jpg",
               "online_rating": 0.0,
-              "views": 253,
+              "views": 268,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16484"
             },
             {
@@ -5875,7 +5875,7 @@
               "release_date": "2018-09-29T00:00:00.000Z",
               "still_path": "/tQLNAlzAI6k6gybsQBteLExPDQP.jpg",
               "online_rating": 0.0,
-              "views": 68,
+              "views": 71,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16485"
             },
             {
@@ -5885,7 +5885,7 @@
               "release_date": "2018-09-29T00:00:00.000Z",
               "still_path": "/7zZqgV0x87kcGCvnYTRAwd1cZPv.jpg",
               "online_rating": 0.0,
-              "views": 56,
+              "views": 62,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16486"
             },
             {
@@ -5895,7 +5895,7 @@
               "release_date": "2018-09-29T00:00:00.000Z",
               "still_path": "/V62AjcoiQAeDppqWwTGzdukXit.jpg",
               "online_rating": 0.0,
-              "views": 69,
+              "views": 77,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16487"
             },
             {
@@ -5905,7 +5905,7 @@
               "release_date": "2018-10-06T00:00:00.000Z",
               "still_path": "/fOfIWiSYLaw1Z62W0rDmGFF2q2k.jpg",
               "online_rating": 0.0,
-              "views": 63,
+              "views": 74,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16488"
             },
             {
@@ -5915,7 +5915,7 @@
               "release_date": "2018-10-06T00:00:00.000Z",
               "still_path": "/gtsCCTv8WADDmu6G5NJ86DNzIK5.jpg",
               "online_rating": 0.0,
-              "views": 48,
+              "views": 56,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16489"
             },
             {
@@ -5925,7 +5925,7 @@
               "release_date": "2018-10-06T00:00:00.000Z",
               "still_path": "/b4KEBR5nqoKrhbpsfufXLWYFHWo.jpg",
               "online_rating": 0.0,
-              "views": 41,
+              "views": 48,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16490"
             },
             {
@@ -5935,7 +5935,7 @@
               "release_date": "2018-10-13T00:00:00.000Z",
               "still_path": "/j9PewnqqsfNacgwO6tLo26tMY0H.jpg",
               "online_rating": 0.0,
-              "views": 41,
+              "views": 46,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16491"
             },
             {
@@ -5945,7 +5945,7 @@
               "release_date": "2018-10-13T00:00:00.000Z",
               "still_path": "/15UnJU7i76B2453ePG2m6OokinJ.jpg",
               "online_rating": 0.0,
-              "views": 59,
+              "views": 68,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16483"
             },
             {
@@ -5955,7 +5955,7 @@
               "release_date": "2018-10-13T00:00:00.000Z",
               "still_path": "/rWsoHnaTzMoWQG1blV9qckmFAjE.jpg",
               "online_rating": 0.0,
-              "views": 40,
+              "views": 43,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16492"
             },
             {
@@ -5965,7 +5965,7 @@
               "release_date": "2018-10-13T00:00:00.000Z",
               "still_path": "/wHLWZB30EeOC990UFVsQCuX8lo4.jpg",
               "online_rating": 0.0,
-              "views": 38,
+              "views": 41,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=788&episode=16493"
             }
           ]
@@ -6097,7 +6097,7 @@
               "release_date": "2018-11-13T00:00:00.000Z",
               "still_path": "/ryHR6yFh7EsR1lGOzJPZ3jryDze.jpg",
               "online_rating": 0.0,
-              "views": 323,
+              "views": 327,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=7698&episode=32039"
             },
             {
@@ -6137,7 +6137,7 @@
               "release_date": "2018-11-13T00:00:00.000Z",
               "still_path": "/pUFh20Kmjdcd53hxjWIM6Y2wbAj.jpg",
               "online_rating": 0.0,
-              "views": 46,
+              "views": 50,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=7698&episode=32043"
             },
             {
@@ -6257,7 +6257,7 @@
               "release_date": null,
               "still_path": null,
               "online_rating": 0.0,
-              "views": 15,
+              "views": 17,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=7698&episode=32055"
             },
             {
@@ -6389,7 +6389,7 @@
               "release_date": "2018-05-12T00:00:00.000Z",
               "still_path": "/mDBSTfbRKAlbP9A4Knl3UJy7rye.jpg",
               "online_rating": 0.0,
-              "views": 118,
+              "views": 121,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=808&episode=16737"
             },
             {
@@ -6399,7 +6399,7 @@
               "release_date": "2018-05-12T00:00:00.000Z",
               "still_path": "/mDBSTfbRKAlbP9A4Knl3UJy7rye.jpg",
               "online_rating": 0.0,
-              "views": 35,
+              "views": 38,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=808&episode=16739"
             },
             {
@@ -6409,7 +6409,7 @@
               "release_date": "2018-05-12T00:00:00.000Z",
               "still_path": "/mDBSTfbRKAlbP9A4Knl3UJy7rye.jpg",
               "online_rating": 0.0,
-              "views": 25,
+              "views": 29,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=808&episode=16742"
             },
             {
@@ -6419,7 +6419,7 @@
               "release_date": "2018-05-12T00:00:00.000Z",
               "still_path": "/mDBSTfbRKAlbP9A4Knl3UJy7rye.jpg",
               "online_rating": 0.0,
-              "views": 33,
+              "views": 35,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=808&episode=16744"
             },
             {
@@ -6591,7 +6591,7 @@
               "release_date": "2018-12-15T00:00:00.000Z",
               "still_path": "/f6OszX27ybn8HaJ7Pnx4L78e40I.jpg",
               "online_rating": 0.0,
-              "views": 62,
+              "views": 65,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=796&episode=16615"
             },
             {
@@ -6601,7 +6601,7 @@
               "release_date": "2018-12-15T00:00:00.000Z",
               "still_path": "/v0klukwfGg35Vb3I7UDdGyeDCyq.jpg",
               "online_rating": 0.0,
-              "views": 15,
+              "views": 18,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=796&episode=16616"
             },
             {
@@ -6611,7 +6611,7 @@
               "release_date": "2018-12-15T00:00:00.000Z",
               "still_path": "/qgUOdHHUlnjSehUhxF2X5p052qM.jpg",
               "online_rating": 0.0,
-              "views": 9,
+              "views": 11,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=796&episode=16617"
             },
             {
@@ -6621,7 +6621,7 @@
               "release_date": "2018-12-15T00:00:00.000Z",
               "still_path": "/xZGCKDKPGILEyswSNc2FgW8Krh7.jpg",
               "online_rating": 0.0,
-              "views": 10,
+              "views": 12,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=796&episode=16618"
             },
             {
@@ -6781,7 +6781,7 @@
               "release_date": "2018-01-20T00:00:00.000Z",
               "still_path": "/ns26tL9Qy1xCec9YA1udMSdyGuE.jpg",
               "online_rating": 0.0,
-              "views": 64,
+              "views": 65,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=844&episode=17098"
             },
             {
@@ -6907,7 +6907,7 @@
               "release_date": "2018-01-13T00:00:00.000Z",
               "still_path": "/gafY4PBXBB2tzUkrrZqUykgTLpX.jpg",
               "online_rating": 0.0,
-              "views": 40,
+              "views": 41,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=800&episode=16682"
             },
             {
@@ -7033,7 +7033,7 @@
               "release_date": "2017-10-14T00:00:00.000Z",
               "still_path": "/g3eHyfei7tX9MnfjxhffLDs80cc.jpg",
               "online_rating": 0.0,
-              "views": 112,
+              "views": 119,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=785&episode=16460"
             },
             {
@@ -7043,7 +7043,7 @@
               "release_date": "2017-10-14T00:00:00.000Z",
               "still_path": "/wntyhoABbYKKK7RNQSL3ozimgQW.jpg",
               "online_rating": 0.0,
-              "views": 21,
+              "views": 25,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=785&episode=16461"
             }
           ]
@@ -7173,7 +7173,7 @@
               "release_date": "2021-01-08T00:00:00.000Z",
               "still_path": "/25vik1SHMRFcZ6qHttSCKiat7od.jpg",
               "online_rating": 0.0,
-              "views": 275,
+              "views": 292,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=785&episode=16471"
             },
             {
@@ -7183,7 +7183,7 @@
               "release_date": "2021-01-08T00:00:00.000Z",
               "still_path": "/Ycc1phIEhtgqCqk5TSjSJzq15j.jpg",
               "online_rating": 0.0,
-              "views": 32,
+              "views": 35,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=785&episode=16472"
             },
             {
@@ -7193,7 +7193,7 @@
               "release_date": "2021-01-08T00:00:00.000Z",
               "still_path": "/eM4k2HEcSr6SznkWQ32cB389xSl.jpg",
               "online_rating": 0.0,
-              "views": 33,
+              "views": 35,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=785&episode=16473"
             }
           ]
@@ -7229,7 +7229,7 @@
               "release_date": "2017-10-01T00:00:00.000Z",
               "still_path": "/3wJ9QN56q9sVHbdTpVycrRjkO36.jpg",
               "online_rating": 10.0,
-              "views": 327,
+              "views": 354,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16625"
             },
             {
@@ -7239,7 +7239,7 @@
               "release_date": "2017-10-01T00:00:00.000Z",
               "still_path": "/8faAT2L6bcratGyVo9U5Q0x4B4B.jpg",
               "online_rating": 10.0,
-              "views": 136,
+              "views": 151,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16626"
             },
             {
@@ -7249,7 +7249,7 @@
               "release_date": "2017-10-01T00:00:00.000Z",
               "still_path": "/hFCueCKBUBC9kpFXDoeqiVvS5CF.jpg",
               "online_rating": 0.0,
-              "views": 65,
+              "views": 73,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16627"
             },
             {
@@ -7259,7 +7259,7 @@
               "release_date": "2017-10-01T00:00:00.000Z",
               "still_path": "/8oFNU3ibJSUNTsHRkMTOVKoBzRu.jpg",
               "online_rating": 0.0,
-              "views": 60,
+              "views": 69,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16628"
             },
             {
@@ -7269,7 +7269,7 @@
               "release_date": "2017-10-01T00:00:00.000Z",
               "still_path": "/tBa3T3EUsqwAf9bu32WNHtTDJUZ.jpg",
               "online_rating": 0.0,
-              "views": 47,
+              "views": 52,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16629"
             },
             {
@@ -7279,7 +7279,7 @@
               "release_date": "2017-10-01T00:00:00.000Z",
               "still_path": "/yUY7bPw0aT1zmUgxZP9mruQDEiz.jpg",
               "online_rating": 0.0,
-              "views": 40,
+              "views": 48,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16630"
             },
             {
@@ -7289,7 +7289,7 @@
               "release_date": "2017-10-01T00:00:00.000Z",
               "still_path": "/2w3IL1JnhwaoPYOZvhdpWE6FacB.jpg",
               "online_rating": 0.0,
-              "views": 26,
+              "views": 32,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16631"
             },
             {
@@ -7299,7 +7299,7 @@
               "release_date": "2017-10-01T00:00:00.000Z",
               "still_path": "/1O9SgZggh4LRRagQjGkXEvgR0mJ.jpg",
               "online_rating": 0.0,
-              "views": 27,
+              "views": 29,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16632"
             },
             {
@@ -7309,7 +7309,7 @@
               "release_date": "2017-10-01T00:00:00.000Z",
               "still_path": "/6zYbvzYY46B6ybfddSUfs1JkEvQ.jpg",
               "online_rating": 0.0,
-              "views": 53,
+              "views": 61,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16633"
             },
             {
@@ -7319,7 +7319,7 @@
               "release_date": "2017-10-01T00:00:00.000Z",
               "still_path": "/vigGabmMtSeaaoWj3LVB3r5718C.jpg",
               "online_rating": 0.0,
-              "views": 36,
+              "views": 38,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16634"
             }
           ]
@@ -7335,7 +7335,7 @@
               "release_date": "2018-05-26T00:00:00.000Z",
               "still_path": "/uynQw0HwT7Y2W42VjTE7CsXo9EX.jpg",
               "online_rating": 0.0,
-              "views": 172,
+              "views": 175,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16635"
             },
             {
@@ -7345,7 +7345,7 @@
               "release_date": "2018-05-26T00:00:00.000Z",
               "still_path": "/mBqiULPSHRzikjrAY4S7LYVy3CG.jpg",
               "online_rating": 0.0,
-              "views": 52,
+              "views": 53,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16636"
             },
             {
@@ -7355,7 +7355,7 @@
               "release_date": "2018-05-26T00:00:00.000Z",
               "still_path": "/6yF4Gp4Xg1oXf81hgkPrVOTuzLo.jpg",
               "online_rating": 0.0,
-              "views": 57,
+              "views": 58,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16637"
             },
             {
@@ -7365,7 +7365,7 @@
               "release_date": "2018-05-26T00:00:00.000Z",
               "still_path": "/VMvxi1a7ZZI7BcJrwmkRBPyfGX.jpg",
               "online_rating": 0.0,
-              "views": 53,
+              "views": 56,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16638"
             },
             {
@@ -7375,7 +7375,7 @@
               "release_date": "2018-05-26T00:00:00.000Z",
               "still_path": "/kISknBop5xF7rNgNOGNYjreSuKE.jpg",
               "online_rating": 0.0,
-              "views": 59,
+              "views": 60,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16639"
             }
           ]
@@ -7391,7 +7391,7 @@
               "release_date": "2019-10-25T00:00:00.000Z",
               "still_path": "/b76R3rnIa0SAjhSKN0uMdg09hkr.jpg",
               "online_rating": 0.0,
-              "views": 1467,
+              "views": 1469,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16640"
             },
             {
@@ -7401,7 +7401,7 @@
               "release_date": "2019-10-25T00:00:00.000Z",
               "still_path": "/yRQpypwafOqhbIO2yHclEcrld15.jpg",
               "online_rating": 0.0,
-              "views": 339,
+              "views": 340,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16641"
             },
             {
@@ -7411,7 +7411,7 @@
               "release_date": "2019-10-25T00:00:00.000Z",
               "still_path": "/nNyPTm8nO7zrEsATDLE7AiFNufR.jpg",
               "online_rating": 0.0,
-              "views": 99,
+              "views": 100,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16642"
             },
             {
@@ -7421,7 +7421,7 @@
               "release_date": "2019-10-25T00:00:00.000Z",
               "still_path": "/9UlDX7tog0ORhRQGZYewqSJOCK1.jpg",
               "online_rating": 0.0,
-              "views": 83,
+              "views": 84,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16643"
             },
             {
@@ -7431,7 +7431,7 @@
               "release_date": "2019-10-25T00:00:00.000Z",
               "still_path": "/6Jyjl4Q7XYA01nBNdOg0igh96O8.jpg",
               "online_rating": 0.0,
-              "views": 63,
+              "views": 64,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=802&episode=16644"
             }
           ]
@@ -7467,7 +7467,7 @@
               "release_date": null,
               "still_path": null,
               "online_rating": 0.0,
-              "views": 45,
+              "views": 47,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=817&episode=16815"
             }
           ]
@@ -8080,7 +8080,7 @@
               "release_date": "1997-06-29T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 69,
+              "views": 93,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=786&episode=16474"
             },
             {
@@ -8090,7 +8090,7 @@
               "release_date": "1997-07-06T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 8,
+              "views": 14,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=786&episode=16475"
             },
             {
@@ -8100,7 +8100,7 @@
               "release_date": "1997-07-13T00:00:00.000Z",
               "still_path": null,
               "online_rating": 0.0,
-              "views": 10,
+              "views": 20,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=786&episode=16476"
             }
           ]
@@ -8388,7 +8388,7 @@
               "release_date": null,
               "still_path": null,
               "online_rating": 0.0,
-              "views": 94,
+              "views": 97,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=824&episode=16974"
             },
             {
@@ -8633,14 +8633,50 @@
               "release_date": "2026-12-04T00:00:00.000Z",
               "still_path": "/6AeYbwIfg5GujCZjANaNgYRe2Ou.jpg",
               "online_rating": 0.0,
-              "views": 93,
+              "views": 192,
               "watch_page": "https://fmftp.net/watch?type=SERIES&id=9420&episode=42667"
             }
           ]
         }
       ],
       "watch_page": "https://fmftp.net/watch?type=SERIES&id=9420"
+    },
+    "Dakatiya Bashi": {
+      "id": "9425",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/64ncVmvRel4ujTMcNyle0wNNNNG.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/ox8I233NajyGxtrDo6ZnwNbUWs9.jpg",
+      "rating": 0.0,
+      "genre": [
+        "Comedy"
+      ],
+      "language": "Bangla Tv Series",
+      "overview": "Three brothers get into big trouble while robbing a wedding house in Lulapur. Their lives begin to change when a mysterious young woman named Camellia enters their lives. As the police investigate the case, the story unfolds through the brothers' blind love for Camellia and her mysterious ways.",
+      "casts": "Partho Sheikh, Tasnia Farin, Arfan Mredha Shiblu, Ishtiaq Ahmed Rumel, Sharaf Ahmed Jibon, Rizvi Rizu, Mohammad Saidur Rahman Pavel, Shamima Nazneen, Shahidul Alam Sachchu, Kochi Khondokar, Sharmin Sultana Shormi",
+      "tmdb_id": "341766",
+      "trailer": "",
+      "total_seasons": 1,
+      "total_episodes": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "episode_count": 1,
+          "episodes": [
+            {
+              "id": "42842",
+              "name": "Episode 1",
+              "episode_number": 1,
+              "release_date": "2026-12-24T00:00:00.000Z",
+              "still_path": null,
+              "online_rating": 0.0,
+              "views": 5,
+              "watch_page": "https://fmftp.net/watch?type=SERIES&id=9425&episode=42842"
+            }
+          ]
+        }
+      ],
+      "watch_page": "https://fmftp.net/watch?type=SERIES&id=9425"
     }
   },
-  "last_updated": "2026-12-23T04:59:00.812389Z"
+  "last_updated": "2026-12-25T04:49:09.960627Z"
 }
