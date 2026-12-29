@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T04:01:45.208880Z",
-  "total_movies": 23132,
+  "generated_at": "2026-12-29T05:45:46.562907Z",
+  "total_movies": 23133,
   "total_series": 1372,
   "total_episodes": 23420,
-  "grand_total": 24504,
+  "grand_total": 24505,
   "movies": {
-    "total": 23132,
+    "total": 23133,
     "categories": [
       {
         "label": "Bollywood",
@@ -51,11 +51,11 @@
         "label": "Hindi Dubbed",
         "category_id": "5",
         "file": "movies/Hindi_dubbed.json",
-        "count": 1561,
-        "new": 0,
+        "count": 1562,
+        "new": 1,
         "updated": 1561,
         "total_episodes": null,
-        "expected_total": 1561
+        "expected_total": 1562
       },
       {
         "label": "Horror",

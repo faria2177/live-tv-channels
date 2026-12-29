@@ -131,7 +131,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 135,
+      "views": 136,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Siccin 5 (2018)/Siccin 5 (2018) Turkish 720p AMZN-WEB x264 AAC 5.1 MSubs-MsMod.mkv",
@@ -190,7 +190,7 @@
         "Horror",
         "Mystery"
       ],
-      "views": 192,
+      "views": 194,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Pengabdi Setan (2017)/Pengabdi Setan.mp4",
@@ -615,7 +615,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 17,
+      "views": 18,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/ATM (2012)/ATM(2012).mp4",
@@ -1201,7 +1201,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 55,
+      "views": 57,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/horror/Saw II (2005)/Saw.II.UNRATED(2005).mp4",
@@ -1429,7 +1429,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/horror/Cube (1997)/Cube(1997).mp4"
     }
   },
-  "last_updated": "2026-12-27T04:20:37.650964Z",
+  "last_updated": "2026-12-29T06:03:25.534771Z",
   "expected_total": 49,
   "failed_pages": null
 }
