@@ -15,7 +15,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 121,
+      "views": 123,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/foreigner movie/Capernaum (2018)/Capernaum.2018.720p.BluRay.x264-[YTS.AM].mp4",
@@ -73,7 +73,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 925,
+      "views": 927,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/foreigner movie/Blue Is The Warmest Color (2013)/Blue.Is.The.Warmest.Color.2013.720p.BluRay.x264-[YTS.AM].mp4",
@@ -131,7 +131,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 476,
+      "views": 480,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/foreigner movie/Irreversible (2002)/Irreversible.2002.720p.BR.800MB.MkvCage.com.mkv",
@@ -188,7 +188,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 68,
+      "views": 70,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/foreigner movie/Close-Up (1992)/Close-Up.1990.720p.BluRay.x264.AAC-[YTS.MX].mp4",
@@ -208,7 +208,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/foreigner movie/Close-Up (1992)/Close-Up.1990.720p.BluRay.x264.AAC-[YTS.MX].mp4"
     }
   },
-  "last_updated": "2026-12-31T05:10:57.252504Z",
+  "last_updated": "2027-01-01T05:28:47.472915Z",
   "expected_total": 7,
   "failed_pages": null
 }
